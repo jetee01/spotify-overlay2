@@ -1,0 +1,1 @@
+{"name":"jete-overlay","version":"2.2.0","private":true,"type":"module","scripts":{"build":"npm --prefix next-app run build","test":"node test.mjs"}}

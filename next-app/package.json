@@ -1,0 +1,1 @@
+{"name":"spotify-overlay","private":true,"scripts":{"build":"next build --webpack && node export-to-pages.mjs"},"dependencies":{"@fontsource/caveat":"^6.0.3","@fontsource/pixelify-sans":"^6.0.1","lucide-react":"^1.98.0","next":"16.5.3","react":"19.3.1","react-dom":"19.3.1"}}
